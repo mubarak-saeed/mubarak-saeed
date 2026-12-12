@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:065f46,100:059669&height=220&section=header&text=Eng.%20Mubarak%20Saeed&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Mobile%20%26%20Web&descAlignY=58&descSize=18" alt="Eng. Mubarak Saeed — Full-Stack Developer" width="100%" />
+<img src="assets/banner.svg" alt="Eng. Mubarak Saeed — Full-Stack Developer, Mobile and Web" width="100%" />
 
 <a href="https://mubarak-saeed.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=059669&center=true&vCenter=true&width=720&lines=I+build+Flutter+mobile+apps;I+build+Laravel+back-end+systems;I+build+Next.js+dashboards+for+businesses;Arabic-first%2C+RTL-ready+products" alt="What I build" />
@@ -128,6 +128,6 @@ preferred tech stack, and your timeline — and I'll reply with a fast estimate.
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B967_779_032_862-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967779032862)
 [![Portfolio](https://img.shields.io/badge/Portfolio-mubarak--saeed.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://mubarak-saeed.vercel.app)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,50:065f46,100:0f172a&height=110&section=footer" alt="" width="100%" />
+<img src="assets/footer.svg" alt="" width="100%" />
 
 </div>
