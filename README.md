@@ -1,121 +1,133 @@
 <div align="center">
 
-# Eng. Mubarak Saeed
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:065f46,100:059669&height=220&section=header&text=Eng.%20Mubarak%20Saeed&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Mobile%20%26%20Web&descAlignY=58&descSize=18" alt="Eng. Mubarak Saeed — Full-Stack Developer" width="100%" />
 
-### Full-Stack Developer — Mobile & Web
+<a href="https://mubarak-saeed.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=059669&center=true&vCenter=true&width=720&lines=I+build+Flutter+mobile+apps;I+build+Laravel+back-end+systems;I+build+Next.js+dashboards+for+businesses;Arabic-first%2C+RTL-ready+products" alt="What I build" />
+</a>
 
-**Laravel · PHP · Flutter · Dart · Next.js · React**
+**مطوّر برمجيات متكامل — تطبيقات جوال وأنظمة ويب للشركات والمؤسسات**
 
-[![GitHub followers](https://img.shields.io/github/followers/mubarak-saeed?style=social)](https://github.com/mubarak-saeed)
-[![Portfolio](https://img.shields.io/badge/Portfolio-mubarak--saeed.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://mubarak-saeed.vercel.app)
-[![Email](https://img.shields.io/badge/Email-mubaraksaeedlab%40gmail.com-blue?style=flat-square&logo=gmail&logoColor=white)](mailto:mubaraksaeedlab@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/967779032862)
-[![Profile views](https://visitor-badge.laobi.icu/badge?page_id=mubarak-saeed&left_color=0d1117&right_color=58a6ff&left_text=Profile%20Views)](https://github.com/mubarak-saeed)
+[![GitHub followers](https://img.shields.io/github/followers/mubarak-saeed?style=for-the-badge&logo=github&label=Followers&color=0f172a)](https://github.com/mubarak-saeed)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://mubarak-saeed.vercel.app)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubaraksaeedlab@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967779032862)
+[![Profile views](https://visitor-badge.laobi.icu/badge?page_id=mubarak-saeed&left_color=0f172a&right_color=059669&left_text=Profile%20Views&style=for-the-badge)](https://github.com/mubarak-saeed)
 
-📍 Sanaa, Yemen · 🌍 Available for remote work (UTC+3)
+📍 **Sanaa, Yemen** &nbsp;·&nbsp; 🌍 **Remote (UTC+3)** &nbsp;·&nbsp; ✅ **Open to freelance & long-term collaborations**
 
 </div>
 
 ---
 
-## Professional Summary
+## 👋 About Me
 
 I build polished mobile applications and reliable back-end systems that solve
-real business problems, with a focus on maintainability, clean architecture,
+real business problems — with a focus on clean architecture, maintainability,
 and shipping production-ready features quickly.
 
-**Key strengths**
+```typescript
+const mubarak = {
+  role: "Full-Stack Developer (Mobile & Web)",
+  location: "Sanaa, Yemen",
+  stack: {
+    mobile: ["Flutter", "Dart"],
+    backend: ["Laravel", "PHP", "REST APIs"],
+    frontend: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    databases: ["PostgreSQL", "MySQL", "MongoDB", "Redis"],
+  },
+  specialties: [
+    "Arabic-first, RTL interfaces",
+    "Admin dashboards & business systems",
+    "Authentication & scalable data models",
+  ],
+  availability: "Open to freelance and long-term collaborations",
+};
+```
 
-- End-to-end product development: mobile apps, back-end APIs, and admin dashboards
-- API design, authentication, and scalable data modeling
-- Arabic-first, RTL user interfaces and performance-sensitive mobile flows
-- Business systems for companies and institutions: management, dashboards, and reporting
+## 🚀 What I Build
 
-## What I Do
-
-- **Mobile apps** — Flutter applications with offline-friendly flows, secure
-  payments, and polished RTL interfaces.
-- **Back-end systems** — REST APIs, authentication, data modeling,
-  scalability, and observability with Laravel and PHP.
-- **Web dashboards** — Admin panels and management systems with Next.js,
-  React, and Tailwind CSS.
-
----
-
-## Tech Stack
-
-**Back-end & Frameworks**
-
-[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org)
-[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-**Mobile**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-
-**Databases & Cache**
-
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com)
-[![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io)
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>📱 Mobile Apps</h3>
+      <p>Flutter applications with polished RTL interfaces, offline-friendly
+      flows, and secure payments.</p>
+    </td>
+    <td align="center" width="33%">
+      <h3>⚙️ Back-End Systems</h3>
+      <p>Laravel & PHP services: REST APIs, authentication, data modeling,
+      scalability, and observability.</p>
+    </td>
+    <td align="center" width="33%">
+      <h3>🖥️ Web Dashboards</h3>
+      <p>Next.js & React admin panels and management systems for companies
+      and institutions.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Selected Projects
+## 🛠️ Tech Stack
 
-### 🎓 GPMS — Graduation Project Management System
+<div align="center">
 
-A complete system for universities that connects students, supervisors, and
-college admins, with an admin panel and REST APIs.
+<img src="https://skillicons.dev/icons?i=laravel,php,flutter,dart,nextjs,react,ts,js,tailwind,postgres,mysql,mongodb,redis,git,github,vscode,postman&perline=9" alt="Tech stack" />
 
-- Repository: [gpms-admin-panel](https://github.com/mubarak-saeed/gpms-admin-panel)
-- Live: [unigpms.com](https://www.unigpms.com)
+</div>
 
-### 🎬 MediaX Platform
-
-A digital content platform for movies, series, and e-books, with a multi-tier
-subscription system and a full admin control panel.
-
-- Repository: [mediax-platform](https://github.com/mubarak-saeed/mediax-platform)
-- Live: [mediax.unigpms.com](https://mediax.unigpms.com)
-
-### 📱 TechCourse App
-
-A Flutter mobile app for students and tech learners, with full RTL support
-and the Cairo font.
-
-- Repository: [tech_course_app](https://github.com/mubarak-saeed/tech_course_app)
-
-### 🖥️ TechCourse Dashboard
-
-A Laravel course-management dashboard with REST APIs serving the mobile and
-client applications.
-
-- Repository: [tech_course_dashboard](https://github.com/mubarak-saeed/tech_course_dashboard)
-
-➡️ [See all my repositories](https://github.com/mubarak-saeed?tab=repositories)
+| Area | Technologies |
+| --- | --- |
+| **Mobile** | Flutter · Dart |
+| **Back-end** | Laravel · PHP · REST APIs |
+| **Front-end** | Next.js · React · TypeScript · JavaScript · Tailwind CSS · Bootstrap |
+| **Databases & Cache** | PostgreSQL · MySQL · MongoDB · Redis |
+| **Tools** | Git · GitHub · VS Code · Postman |
 
 ---
 
-## Contact & Availability
+## 🌟 Featured Projects
 
-[![Email](https://img.shields.io/badge/Gmail-mubaraksaeedlab%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubaraksaeedlab@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967779032862)
-[![GitHub](https://img.shields.io/badge/GitHub-mubarak--saeed-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mubarak-saeed)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mubarak-saeed.vercel.app)
+| Project | Description | Stack | Links |
+| --- | --- | --- | --- |
+| 🎓 **GPMS** | Graduation Project Management System connecting students, supervisors, and college admins, with an admin panel and REST APIs | Laravel · PHP · MySQL | [Repo](https://github.com/mubarak-saeed/gpms-admin-panel) · [Live](https://www.unigpms.com) |
+| 🎬 **MediaX Platform** | Digital content platform for movies, series, and e-books, with multi-tier subscriptions and a full admin control panel | Laravel · PHP | [Repo](https://github.com/mubarak-saeed/mediax-platform) · [Live](https://mediax.unigpms.com) |
+| 📱 **TechCourse App** | Mobile learning app for students and tech learners, Arabic-first with full RTL support | Flutter · Dart | [Repo](https://github.com/mubarak-saeed/tech_course_app) |
+| 🖥️ **TechCourse Dashboard** | Course-management dashboard with REST APIs serving mobile and client apps | Laravel · PHP | [Repo](https://github.com/mubarak-saeed/tech_course_dashboard) |
 
-- ✅ Open to freelance projects and long-term collaborations.
-- 🕐 Remote, UTC+3 working hours preferred.
-- ✉️ For a fast estimate, send a project summary with deliverables, tech
-  stack, and your desired timeline.
+<div align="center">
+
+**[➡️ Explore all my repositories](https://github.com/mubarak-saeed?tab=repositories)**
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mubarak-saeed&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubarak-saeed&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=mubarak-saeed&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 🤝 Let's Work Together
+
+Have a project in mind? Send me a short summary with the deliverables, your
+preferred tech stack, and your timeline — and I'll reply with a fast estimate.
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Gmail-mubaraksaeedlab%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubaraksaeedlab@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B967_779_032_862-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967779032862)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mubarak--saeed.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://mubarak-saeed.vercel.app)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,50:065f46,100:0f172a&height=110&section=footer" alt="" width="100%" />
+
+</div>
