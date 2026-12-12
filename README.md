@@ -3,16 +3,16 @@
 <img src="assets/banner.svg" alt="Eng. Mubarak Saeed — Full-Stack Developer, Mobile and Web" width="100%" />
 
 <a href="https://mubarak-saeed.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=059669&center=true&vCenter=true&width=720&lines=I+build+Flutter+mobile+apps;I+build+Laravel+back-end+systems;I+build+Next.js+dashboards+for+businesses;Arabic-first%2C+RTL-ready+products" alt="What I build" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=I+build+Flutter+mobile+apps;I+build+Laravel+back-end+systems;I+build+Next.js+dashboards+for+businesses;Arabic-first%2C+RTL-ready+products" alt="What I build" />
 </a>
 
 **مطوّر برمجيات متكامل — تطبيقات جوال وأنظمة ويب للشركات والمؤسسات**
 
-[![GitHub followers](https://img.shields.io/github/followers/mubarak-saeed?style=for-the-badge&logo=github&label=Followers&color=0f172a)](https://github.com/mubarak-saeed)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://mubarak-saeed.vercel.app)
+[![GitHub followers](https://img.shields.io/github/followers/mubarak-saeed?style=for-the-badge&logo=github&label=Followers&color=0B1220)](https://github.com/mubarak-saeed)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://mubarak-saeed.vercel.app)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubaraksaeedlab@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967779032862)
-[![Profile views](https://visitor-badge.laobi.icu/badge?page_id=mubarak-saeed&left_color=0f172a&right_color=059669&left_text=Profile%20Views&style=for-the-badge)](https://github.com/mubarak-saeed)
+[![Profile views](https://visitor-badge.laobi.icu/badge?page_id=mubarak-saeed&left_color=0B1220&right_color=2563EB&left_text=Profile%20Views&style=for-the-badge)](https://github.com/mubarak-saeed)
 
 📍 **Sanaa, Yemen** &nbsp;·&nbsp; 🌍 **Remote (UTC+3)** &nbsp;·&nbsp; ✅ **Open to freelance & long-term collaborations**
 
@@ -126,7 +126,7 @@ preferred tech stack, and your timeline — and I'll reply with a fast estimate.
 
 [![Email](https://img.shields.io/badge/Gmail-mubaraksaeedlab%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubaraksaeedlab@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B967_779_032_862-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967779032862)
-[![Portfolio](https://img.shields.io/badge/Portfolio-mubarak--saeed.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://mubarak-saeed.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mubarak--saeed.vercel.app-0B1220?style=for-the-badge&logo=vercel&logoColor=white)](https://mubarak-saeed.vercel.app)
 
 <img src="assets/footer.svg" alt="" width="100%" />
 
