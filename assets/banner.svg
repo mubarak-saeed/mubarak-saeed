@@ -2,12 +2,12 @@
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1220"/>
-      <stop offset="55%" stop-color="#1E3A8A"/>
-      <stop offset="100%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#164E63"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
     </linearGradient>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#BFDBFE"/>
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A5F3FC"/>
     </linearGradient>
   </defs>
 
@@ -17,7 +17,7 @@
   <circle cx="1080" cy="40" r="150" fill="#ffffff" opacity="0.06"/>
   <circle cx="1150" cy="120" r="90" fill="#ffffff" opacity="0.08"/>
   <circle cx="90" cy="300" r="130" fill="#ffffff" opacity="0.05"/>
-  <circle cx="180" cy="60" r="55" fill="#38BDF8" opacity="0.14"/>
+  <circle cx="180" cy="60" r="55" fill="#22D3EE" opacity="0.14"/>
 
   <!-- code brackets decoration -->
   <text x="1010" y="215" font-family="'Fira Code', Consolas, monospace" font-size="120" font-weight="700" fill="#ffffff" opacity="0.14">&lt;/&gt;</text>
@@ -28,6 +28,6 @@
 
   <text x="600" y="118" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#ffffff">Eng. Mubarak Saeed</text>
   <rect x="500" y="140" width="200" height="5" rx="2.5" fill="url(#accent)"/>
-  <text x="600" y="188" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#DBEAFE">Full-Stack Developer | Mobile &amp; Web</text>
-  <text x="600" y="228" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="19" fill="#93C5FD">Laravel · Flutter · Next.js · React</text>
+  <text x="600" y="188" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#CFFAFE">Full-Stack Developer | Mobile &amp; Web</text>
+  <text x="600" y="228" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="19" fill="#67E8F9">Laravel · Flutter · Next.js · React</text>
 </svg>
