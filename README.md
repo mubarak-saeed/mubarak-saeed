@@ -11,6 +11,7 @@
 [![GitHub followers](https://img.shields.io/github/followers/mubarak-saeed?style=for-the-badge&logo=github&label=Followers&color=0B1220)](https://github.com/mubarak-saeed)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://mubarak-saeed.vercel.app)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubaraksaeedlab@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eng-mubarak-saeed/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967779032862)
 [![Profile views](https://visitor-badge.laobi.icu/badge?page_id=mubarak-saeed&left_color=0B1220&right_color=2563EB&left_text=Profile%20Views&style=for-the-badge)](https://github.com/mubarak-saeed)
 
@@ -125,6 +126,7 @@ preferred tech stack, and your timeline — and I'll reply with a fast estimate.
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Gmail-mubaraksaeedlab%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubaraksaeedlab@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-eng--mubarak--saeed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eng-mubarak-saeed/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B967_779_032_862-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967779032862)
 [![Portfolio](https://img.shields.io/badge/Portfolio-mubarak--saeed.vercel.app-0B1220?style=for-the-badge&logo=vercel&logoColor=white)](https://mubarak-saeed.vercel.app)
 
