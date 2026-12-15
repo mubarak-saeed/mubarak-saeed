@@ -109,10 +109,10 @@ const mubarak = {
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=mubarak-saeed&show=reviews,prs_merged,prs_merged_percentage,contributions,all_time_contribs&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true"
+<img src="https://github-readme-stats.vercel.app/api?username=mubarak-saeed&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&show=reviews,prs_mearged,prs_merged_percentage"
         alt="GitHub stats" />
         
-<img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubarak-saeed&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Top languages" />
+<img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubarak-saeed&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&" alt="Top languages" />
 
 <img height="200" src="https://streak-stats.demolab.com/?user=mubarak-saeed&theme=tokyonight&hide_border=true&border_radius=5&card_width=500&card_height=200" alt="GitHub streak" />
 
