@@ -134,4 +134,5 @@ preferred tech stack, and your timeline — and I'll reply with a fast estimate.
 
 <img src="assets/footer.svg" alt="" width="100%" />
 
+
 </div>
